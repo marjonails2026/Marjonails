@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marjo Nails</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,sans-serif}
+html{scroll-behavior:smooth}
+body{background:#fff;color:#111}
+.hero{
+height:100vh;
+background:url('https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+display:flex;justify-content:center;align-items:center;position:relative}
+.hero::before{
+content:'';position:absolute;inset:0;background:rgba(0,0,0,.55)}
+.hero-content{position:relative;color:#fff;text-align:center;padding:20px}
+.hero-content h1{font-size:4rem}
+.menu-toggle{
+position:fixed;top:20px;left:20px;color:white;font-size:32px;cursor:pointer;z-index:1001}
+.sidebar{
+position:fixed;left:-260px;top:0;width:260px;height:100%;
+background:black;padding-top:80px;transition:.4s;z-index:1000}
+.sidebar.active{left:0}
+.sidebar a{
+display:block;color:white;text-decoration:none;padding:18px 24px;border-bottom:1px solid #333}
+section{padding:80px 10%}
+h2{text-align:center;margin-bottom:20px}
+.card{
+max-width:900px;margin:auto;background:white;padding:30px;border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,.1);line-height:1.8}
+.whatsapp{
+position:fixed;bottom:20px;right:20px;background:#25D366;color:white;
+text-decoration:none;padding:15px 22px;border-radius:40px;font-weight:bold}
+footer{text-align:center;padding:25px;background:black;color:white}
+</style>
+</head>
+<body>
+
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+<nav class="sidebar" id="sidebar">
+<a href="#inicio" onclick="toggleMenu()">Inicio</a>
+<a href="#reservas" onclick="toggleMenu()">Reservas</a>
+<a href="#trabajos" onclick="toggleMenu()">Trabajos</a>
+<a href="#precios" onclick="toggleMenu()">Precios</a>
+</nav>
+
+<header class="hero">
+<div class="hero-content">
+<h1>Bienvenidos a Marjo Nails</h1>
+<p>Elegancia, belleza y cuidado para tus uñas</p>
+</div>
+</header>
+
+<section id="inicio">
+<h2>Inicio</h2>
+<div class="card">
+Las uñas no son solo una manera de vernos más lindos y organizados sino también nos da seguridad en nosotros mismos sintiéndonos empoderados.
+</div>
+</section>
+
+<section id="reservas">
+<h2>Reservas</h2>
+<div class="card">
+Para tu reserva se te pedirá una seña para poder agendarte el día que decidas.<br><br>
+Las cancelaciones se hacen con 24 hs de anticipación.<br><br>
+Si no cumple con este sistema no se le reembolsará.
+</div>
+</section>
+
+<section id="trabajos">
+<h2>Trabajos</h2>
+<div class="card">
+Trabajamos con limpiezas, soft gel, semipermanente, press on y pedicura.
+</div>
+</section>
+
+<section id="precios">
+<h2>Precios</h2>
+<div class="card">
+Los precios varían dependiendo del diseño pero te damos un estimado:<br><br>
+<strong>Press On:</strong> entre $17.000 y $19.000<br>
+<strong>Soft Gel:</strong> entre $17.000 y $20.000<br>
+<strong>Semipermanente:</strong> entre $15.000 y $19.000<br>
+<strong>Limpieza:</strong> $15.000
+</div>
+</section>
+
+<footer>© Marjo Nails</footer>
+
+<a class="whatsapp" href="https://wa.me/543704554150?text=Hola%20Majo%20quiero%20reservar%20mi%20turno" target="_blank">WhatsApp</a>
+
+<script>
+function toggleMenu(){
+document.getElementById('sidebar').classList.toggle('active');
+}
+</script>
+</body>
+</html>
